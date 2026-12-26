@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=665c5584dc89677f9b1afe926cfb224c932558b03cba4c7648a9a87939e52045 -->
+<!-- phil-dev source-sha256=e85d12713c6a60f6b2af21ad78b3675013c01b65cef50e59ceb3fb8069ad1730 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,14 @@ Tous les changements notables de `tilttek/encounter` seront consignés dans ce f
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
